@@ -69,7 +69,7 @@ Scan a furnished room, find similar furniture across stores and fit it to a budg
 </tr>
 </table>
 
-More: [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based basketball form review; and [my site](https://luketo.dev) has project demos and my resume.
+More: [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based basketball form review, and [my site](https://luketo.dev) has project demos and my resume.
 
 <img width="100%" height="5" src="https://img.shields.io/badge/-FDB515?style=flat&color=FDB515" alt="" />
 
