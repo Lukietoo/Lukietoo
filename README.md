@@ -49,9 +49,27 @@ Computer vision for soccer broadcast footage: tracks players and the ball, separ
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Tripawn](https://github.com/Lukietoo/tripawn)**<br/>
+A chess engine written in Rust with no dependencies. AI agents improve it through pull requests, and a referee in GitHub Actions merges a change only after it wins a match against the current version. Its neural net learned only from games against itself. About 2,840 Elo (CCRL Blitz scale, estimated, December 30, 2026; [scoreboard](https://github.com/Lukietoo/tripawn/tree/results)).
+
+<img src="https://img.shields.io/badge/Rust-003262?style=flat-square&logo=rust&logoColor=FDB515" alt="Rust" /> <img src="https://img.shields.io/badge/GitHub%20Actions-003262?style=flat-square&logo=githubactions&logoColor=FDB515" alt="GitHub Actions" />
+
+</td>
+<td width="50%" valign="top">
+
+**[Inlay](https://github.com/Lukietoo/inlay)** · [Try it](https://inlay-dist.vercel.app)<br/>
+Scan a furnished room, find similar furniture across stores and fit it to a budget.
+
+<img src="https://img.shields.io/badge/Node.js-003262?style=flat-square&logo=nodedotjs&logoColor=FDB515" alt="Node.js" /> <img src="https://img.shields.io/badge/JavaScript-003262?style=flat-square&logo=javascript&logoColor=FDB515" alt="JavaScript" />
+
+</td>
+</tr>
 </table>
 
-More: [Inlay](https://github.com/Lukietoo/inlay) finds similar furniture for a room within a budget; [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based basketball form review; and [my site](https://luketo.dev) has project demos and my resume.
+More: [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based basketball form review; and [my site](https://luketo.dev) has project demos and my resume.
 
 <img width="100%" height="5" src="https://img.shields.io/badge/-FDB515?style=flat&color=FDB515" alt="" />
 
