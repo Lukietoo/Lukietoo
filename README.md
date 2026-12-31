@@ -14,62 +14,72 @@ Incoming intern at SoFi. Previously worked on AI agent implementation at Benchli
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-**[Lecture Search](https://github.com/Lukietoo/lecture-search)** · [Try it](https://luketo.dev/lecture-search)<br/>
-Search a collection of recorded lectures by meaning and keywords, then jump straight to the moment that answers your question. Runs locally; transcripts and recordings stay on your computer.
+**[Tripawn](https://github.com/Lukietoo/tripawn)** · [scoreboard](https://github.com/Lukietoo/tripawn/tree/results)<br/>
+A chess engine in Rust that AI agents keep making stronger. Estimated **~2,840 Elo**.
 
-<img src="https://img.shields.io/badge/Python-003262?style=flat-square&logo=python&logoColor=FDB515" alt="Python" /> <img src="https://img.shields.io/badge/Local%20AI-003262?style=flat-square" alt="Local AI" />
-
-</td>
-<td width="50%" valign="top">
-
-**[SF Bike](https://github.com/Lukietoo/sf-bike)**<br/>
-A browser cycling simulator for San Francisco with rideable hills, a third-person cyclist, first-person cockpit, city map, landmarks, and procedural fallback city.
-
-<img src="https://img.shields.io/badge/Three.js-003262?style=flat-square&logo=threedotjs&logoColor=FDB515" alt="Three.js" /> <img src="https://img.shields.io/badge/JavaScript-003262?style=flat-square&logo=javascript&logoColor=FDB515" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Rust-003262?style=flat-square&logo=rust&logoColor=FDB515" alt="Rust" /> <img src="https://img.shields.io/badge/Neural%20network-003262?style=flat-square" alt="Neural network" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Pokémon Card Scanner](https://github.com/Lukietoo/pokemon-card-scanner)**<br/>
-A full-screen camera and upload app that tracks multiple cards, reads titles and collector numbers with on-device OCR, and overlays live price estimates.
+<a href="https://github.com/Lukietoo/pitchvision"><img src="./assets/pitchvision.gif" width="100%" alt="PitchVision demo" /></a>
 
-<img src="https://img.shields.io/badge/TypeScript-003262?style=flat-square&logo=typescript&logoColor=FDB515" alt="TypeScript" /> <img src="https://img.shields.io/badge/Computer%20Vision-003262?style=flat-square" alt="Computer vision" />
-
-</td>
-<td width="50%" valign="top">
-
-**[PitchVision](https://github.com/Lukietoo/pitchvision)**<br/>
-Computer vision for soccer broadcast footage: tracks players and the ball, separates teams by jersey color, maps the view onto a top-down pitch, and draws a tactical radar.
+**[PitchVision](https://github.com/Lukietoo/pitchvision)** · [season report](https://luketo.dev/pitchvision-report)<br/>
+Turns soccer broadcast footage into player tracking and tactics drawn on the pitch.
 
 <img src="https://img.shields.io/badge/Python-003262?style=flat-square&logo=python&logoColor=FDB515" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-003262?style=flat-square&logo=pytorch&logoColor=FDB515" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenCV-003262?style=flat-square&logo=opencv&logoColor=FDB515" alt="OpenCV" />
 
 </td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Lukietoo/lecture-search"><img src="./assets/lecture-search.gif" width="100%" alt="Lecture Search demo" /></a>
+
+**[Lecture Search](https://github.com/Lukietoo/lecture-search)** · [try it](https://luketo.dev/lecture-search)<br/>
+Ask a question across hours of lectures and jump to the second that answers it.
+
+<img src="https://img.shields.io/badge/Python-003262?style=flat-square&logo=python&logoColor=FDB515" alt="Python" /> <img src="https://img.shields.io/badge/Local%20AI-003262?style=flat-square" alt="Local AI" />
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Tripawn](https://github.com/Lukietoo/tripawn)**<br/>
-A chess engine written in Rust with no dependencies. AI agents improve it through pull requests, and a referee in GitHub Actions merges a change only after it wins a match against the current version. Its neural net learned only from games against itself. About 2,840 Elo (CCRL Blitz scale, estimated, December 30, 2026; [scoreboard](https://github.com/Lukietoo/tripawn/tree/results)).
+<a href="https://github.com/Lukietoo/inlay"><img src="./assets/inlay.gif" width="100%" alt="Inlay demo" /></a>
 
-<img src="https://img.shields.io/badge/Rust-003262?style=flat-square&logo=rust&logoColor=FDB515" alt="Rust" /> <img src="https://img.shields.io/badge/GitHub%20Actions-003262?style=flat-square&logo=githubactions&logoColor=FDB515" alt="GitHub Actions" />
+**[Inlay](https://github.com/Lukietoo/inlay)** · [try it](https://inlay-dist.vercel.app)<br/>
+Scan a room and get matching furniture from 10 stores, fit to your budget.
+
+<img src="https://img.shields.io/badge/Node.js-003262?style=flat-square&logo=nodedotjs&logoColor=FDB515" alt="Node.js" /> <img src="https://img.shields.io/badge/JavaScript-003262?style=flat-square&logo=javascript&logoColor=FDB515" alt="JavaScript" />
 
 </td>
 <td width="50%" valign="top">
 
-**[Inlay](https://github.com/Lukietoo/inlay)** · [Try it](https://inlay-dist.vercel.app)<br/>
-Scan a furnished room, find similar furniture across stores and fit it to a budget.
+<a href="https://github.com/Lukietoo/sf-bike"><img src="./assets/sf-bike.jpg" width="100%" alt="SF Bike demo" /></a>
 
-<img src="https://img.shields.io/badge/Node.js-003262?style=flat-square&logo=nodedotjs&logoColor=FDB515" alt="Node.js" /> <img src="https://img.shields.io/badge/JavaScript-003262?style=flat-square&logo=javascript&logoColor=FDB515" alt="JavaScript" />
+**[SF Bike](https://github.com/Lukietoo/sf-bike)**<br/>
+Ride San Francisco in the browser, with hill physics, landmarks and Google 3D tiles.
+
+<img src="https://img.shields.io/badge/Three.js-003262?style=flat-square&logo=threedotjs&logoColor=FDB515" alt="Three.js" /> <img src="https://img.shields.io/badge/TypeScript-003262?style=flat-square&logo=typescript&logoColor=FDB515" alt="TypeScript" />
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top" colspan="2">
+
+**[Pokémon Card Scanner](https://github.com/Lukietoo/pokemon-card-scanner)**<br/>
+Point a camera at your cards and see live prices pinned to each one.
+
+<img src="https://img.shields.io/badge/TypeScript-003262?style=flat-square&logo=typescript&logoColor=FDB515" alt="TypeScript" /> <img src="https://img.shields.io/badge/OCR-003262?style=flat-square" alt="OCR" />
 
 </td>
 </tr>
 </table>
 
-More: [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based basketball form review, and [my site](https://luketo.dev) has project demos and my resume.
+More: [Dump](https://lukietoo.github.io/dump/) (trip photos that sort themselves), [Murmuration](https://lukietoo.github.io/murmuration/) (a million starlings on your GPU), [Tally](https://github.com/Lukietoo/tally/tree/main/event-finance) (hackathon receipt checks), [ShotGrade](https://github.com/Lukietoo/shotgrade) (jump shot form from video) and [Walk This Listing](https://github.com/Lukietoo/walk-this-listing) (floor plan to a walkable 3D house). Demos for all of them are on [luketo.dev](https://luketo.dev/projects).
 
 <img width="100%" height="5" src="https://img.shields.io/badge/-FDB515?style=flat&color=FDB515" alt="" />
 
@@ -78,7 +88,7 @@ More: [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based ba
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css&theme=dark" alt="Python, Java, JavaScript, TypeScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=py,rust,ts,js,java,html,css&theme=dark" alt="Python, Rust, TypeScript, JavaScript, Java, HTML, CSS" />
 
 **Backend**
 
