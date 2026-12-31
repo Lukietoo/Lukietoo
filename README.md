@@ -26,8 +26,6 @@ A chess engine in Rust that AI agents keep making stronger. Estimated **~2,840 E
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Lukietoo/pitchvision"><img src="./assets/pitchvision.gif" width="100%" alt="PitchVision demo" /></a>
-
 **[PitchVision](https://github.com/Lukietoo/pitchvision)** · [season report](https://luketo.dev/pitchvision-report)<br/>
 Turns soccer broadcast footage into player tracking and tactics drawn on the pitch.
 
@@ -35,8 +33,6 @@ Turns soccer broadcast footage into player tracking and tactics drawn on the pit
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/Lukietoo/lecture-search"><img src="./assets/lecture-search.gif" width="100%" alt="Lecture Search demo" /></a>
 
 **[Lecture Search](https://github.com/Lukietoo/lecture-search)** · [try it](https://luketo.dev/lecture-search)<br/>
 Ask a question across hours of lectures and jump to the second that answers it.
@@ -48,8 +44,6 @@ Ask a question across hours of lectures and jump to the second that answers it.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Lukietoo/inlay"><img src="./assets/inlay.gif" width="100%" alt="Inlay demo" /></a>
-
 **[Inlay](https://github.com/Lukietoo/inlay)** · [try it](https://inlay-dist.vercel.app)<br/>
 Scan a room and get matching furniture from 10 stores, fit to your budget.
 
@@ -57,8 +51,6 @@ Scan a room and get matching furniture from 10 stores, fit to your budget.
 
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/Lukietoo/sf-bike"><img src="./assets/sf-bike.jpg" width="100%" alt="SF Bike demo" /></a>
 
 **[SF Bike](https://github.com/Lukietoo/sf-bike)**<br/>
 Ride San Francisco in the browser, with hill physics, landmarks and Google 3D tiles.
