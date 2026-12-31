@@ -1,33 +1,57 @@
-<p align="center"> <img src="./name.svg" width="360" alt="Luke To" /> </p> <p align="center"> <img src="https://img.shields.io/badge/UC%20Berkeley-EECS%20%2B%20Bioengineering-003262?style=for-the-badge&labelColor=FDB515&color=003262" alt="UC Berkeley EECS + Bioengineering" /> </p> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FDB515&center=true&vCenter=true&width=520&height=45&lines=Backend+%26+APIs;Computer+vision;Web+applications;Data+analysis+%26+visualization" alt="Backend and APIs, Computer vision, Web applications, Data analysis and visualization" /> </p> <p align="center"> <a href="https://luketo.dev"><img src="https://img.shields.io/badge/luketo.dev-003262?style=for-the-badge&logo=googlechrome&logoColor=FDB515" alt="Website" /></a> <a href="https://www.linkedin.com/in/luketo/"><img src="https://img.shields.io/badge/LinkedIn-003262?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZEQjUxNSI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPg==" alt="LinkedIn" /></a> <a href="mailto:luketruongto@berkeley.edu"><img src="https://img.shields.io/badge/Email-003262?style=for-the-badge&logo=gmail&logoColor=FDB515" alt="Email" /></a> <a href="https://twitter.com/Lukietoo"><img src="https://img.shields.io/badge/X-003262?style=for-the-badge&logo=x&logoColor=FDB515" alt="X" /></a> <a href="https://instagram.com/lukietoo"><img src="https://img.shields.io/badge/Instagram-003262?style=for-the-badge&logo=instagram&logoColor=FDB515" alt="Instagram" /></a> </p> <img width="100%" height="5" src="https://img.shields.io/badge/-FDB515?style=flat&color=FDB515" alt="" />
+<p align="center"> <img src="./name.svg" width="360" alt="Luke To" /> </p>
+<p align="center"> <img src="https://img.shields.io/badge/UC%20Berkeley-EECS%20%2B%20Bioengineering-003262?style=for-the-badge&labelColor=FDB515&color=003262" alt="UC Berkeley EECS + Bioengineering" /> </p>
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FDB515&center=true&vCenter=true&width=520&height=45&lines=AI+%26+machine+learning;Computer+vision;Backend+%26+APIs;Interactive+web+apps" alt="AI and machine learning, Computer vision, Backend and APIs, Interactive web apps" /> </p>
+<p align="center"> <a href="https://luketo.dev"><img src="https://img.shields.io/badge/luketo.dev-003262?style=for-the-badge&logo=googlechrome&logoColor=FDB515" alt="Website" /></a> <a href="https://www.linkedin.com/in/luketo/"><img src="https://img.shields.io/badge/LinkedIn-003262?style=for-the-badge&logo=linkedin&logoColor=FDB515" alt="LinkedIn" /></a> <a href="mailto:luketruongto@berkeley.edu"><img src="https://img.shields.io/badge/Email-003262?style=for-the-badge&logo=gmail&logoColor=FDB515" alt="Email" /></a> <a href="https://twitter.com/Lukietoo"><img src="https://img.shields.io/badge/X-003262?style=for-the-badge&logo=x&logoColor=FDB515" alt="X" /></a> <a href="https://instagram.com/lukietoo"><img src="https://img.shields.io/badge/Instagram-003262?style=for-the-badge&logo=instagram&logoColor=FDB515" alt="Instagram" /></a> </p>
+<img width="100%" height="5" src="https://img.shields.io/badge/-FDB515?style=flat&color=FDB515" alt="" />
 
-Interested in startups, AI, health and finance.
+I’m a UC Berkeley student studying EECS and Bioengineering, interested in startups, AI, health, and finance. I build tools that make complex data and real-world workflows easier to use.
 
 Incoming intern at SoFi. Previously worked on AI agent implementation at Benchling, and as a data analyst at the American Red Cross and AMN Healthcare.
 
 <img width="100%" height="5" src="https://img.shields.io/badge/-003262?style=flat&color=003262" alt="" />
 
-### Recent Projects
+### Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[PitchVision](https://github.com/Lukietoo/pitchvision)**<br/>
-Computer vision for soccer broadcast footage. Tracks every player and the ball, splits teams by jersey color, maps the broadcast view onto a top-down pitch for speed and distance, and draws a live tactical radar.
+**[Lecture Search](https://github.com/Lukietoo/lecture-search)** · [Try it](https://luketo.dev/lecture-search)<br/>
+Search a collection of recorded lectures by meaning and keywords, then jump straight to the moment that answers your question. Runs locally; transcripts and recordings stay on your computer.
 
-<img src="https://img.shields.io/badge/Python-003262?style=flat-square&logo=python&logoColor=FDB515" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-003262?style=flat-square&logo=pytorch&logoColor=FDB515" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenCV-003262?style=flat-square&logo=opencv&logoColor=FDB515" alt="OpenCV" /> <img src="https://img.shields.io/badge/YOLO-003262?style=flat-square" alt="YOLO" />
+<img src="https://img.shields.io/badge/Python-003262?style=flat-square&logo=python&logoColor=FDB515" alt="Python" /> <img src="https://img.shields.io/badge/Local%20AI-003262?style=flat-square" alt="Local AI" />
 
 </td>
 <td width="50%" valign="top">
 
-**[luketo.dev](https://luketo.dev)**<br/>
-My personal site: experience, projects with video demos, and resume. Plain HTML, CSS and JS, hosted on Vercel.
+**[SF Bike](https://github.com/Lukietoo/sf-bike)**<br/>
+A browser cycling simulator for San Francisco with rideable hills, a third-person cyclist, first-person cockpit, city map, landmarks, and procedural fallback city.
 
-<img src="https://img.shields.io/badge/JavaScript-003262?style=flat-square&logo=javascript&logoColor=FDB515" alt="JavaScript" /> <img src="https://img.shields.io/badge/Vercel-003262?style=flat-square&logo=vercel&logoColor=FDB515" alt="Vercel" />
+<img src="https://img.shields.io/badge/Three.js-003262?style=flat-square&logo=threedotjs&logoColor=FDB515" alt="Three.js" /> <img src="https://img.shields.io/badge/JavaScript-003262?style=flat-square&logo=javascript&logoColor=FDB515" alt="JavaScript" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Pokémon Card Scanner](https://github.com/Lukietoo/pokemon-card-scanner)**<br/>
+A full-screen camera and upload app that tracks multiple cards, reads titles and collector numbers with on-device OCR, and overlays live price estimates.
+
+<img src="https://img.shields.io/badge/TypeScript-003262?style=flat-square&logo=typescript&logoColor=FDB515" alt="TypeScript" /> <img src="https://img.shields.io/badge/Computer%20Vision-003262?style=flat-square" alt="Computer vision" />
+
+</td>
+<td width="50%" valign="top">
+
+**[PitchVision](https://github.com/Lukietoo/pitchvision)**<br/>
+Computer vision for soccer broadcast footage: tracks players and the ball, separates teams by jersey color, maps the view onto a top-down pitch, and draws a tactical radar.
+
+<img src="https://img.shields.io/badge/Python-003262?style=flat-square&logo=python&logoColor=FDB515" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-003262?style=flat-square&logo=pytorch&logoColor=FDB515" alt="PyTorch" /> <img src="https://img.shields.io/badge/OpenCV-003262?style=flat-square&logo=opencv&logoColor=FDB515" alt="OpenCV" />
 
 </td>
 </tr>
 </table>
+
+More: [Inlay](https://github.com/Lukietoo/inlay) finds similar furniture for a room within a budget; [ShotGrade](https://github.com/Lukietoo/shotgrade) explores video-based basketball form review; and [my site](https://luketo.dev) has project demos and my resume.
 
 <img width="100%" height="5" src="https://img.shields.io/badge/-FDB515?style=flat&color=FDB515" alt="" />
 
