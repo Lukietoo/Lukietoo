@@ -11,9 +11,16 @@ on:
     branches:
       - main
  
+# The daily run and a push-triggered run can overlap; both commit the SVG to
+# main, so let one finish before the next starts instead of racing to push.
+concurrency:
+  group: metrics
+  cancel-in-progress: false
+
 jobs:
   isocalendar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
